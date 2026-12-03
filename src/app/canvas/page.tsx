@@ -29,7 +29,6 @@ import type {
 } from '@/types';
 import { detectComponents, type RawScanElement } from '@/lib/component-detector';
 import {
-  buildExpectationsFromChanges,
   capturePriorBoxes,
   extractActualBoxes,
 } from '@/lib/fidelity-client';
